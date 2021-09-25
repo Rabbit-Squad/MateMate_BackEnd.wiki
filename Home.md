@@ -15,7 +15,7 @@
 * [[POST] 참여 신청](https://github.com/Rabbit-Squad/MateMate_BackEnd/wiki/%E2%9C%94%EF%B8%8F-%EC%B0%B8%EC%97%AC-%EC%8B%A0%EC%B2%AD)  
 
 ## ✔️ 내 게시글 신청자 조회  
-* [[GET] 신청자 조회]
+* [[GET] 신청자 조회](https://github.com/Rabbit-Squad/MateMate_BackEnd/wiki/%E2%9C%94%EF%B8%8F-%EB%82%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%8B%A0%EC%B2%AD%EC%9E%90-%EC%A1%B0%ED%9A%8C)
 
 ## ✔️ 계정 정보 조회
 * [[GET] 계정 정보 조회](https://github.com/Rabbit-Squad/MateMate_BackEnd/wiki/%E2%9C%94%EF%B8%8F-%EA%B3%84%EC%A0%95-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
