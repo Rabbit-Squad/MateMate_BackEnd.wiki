@@ -19,3 +19,6 @@
 
 ## ✔️ 계정 정보 조회
 * [[GET] 계정 정보 조회](https://github.com/Rabbit-Squad/MateMate_BackEnd/wiki/%E2%9C%94%EF%B8%8F-%EA%B3%84%EC%A0%95-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+
+## ✔️ 회원 탈퇴
+* [[DELETE] 회원 탈퇴](https://github.com/Rabbit-Squad/MateMate_BackEnd/wiki/%E2%9C%94%EF%B8%8F-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
